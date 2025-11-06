@@ -1,0 +1,101 @@
+.container {
+  display: flex;
+  width: 100%;
+  padding: 80px 40px;
+  background-color: #1a1a1a; /* پس‌زمینه تیره مشابه عکس */
+  gap: 40px;
+  color: #e5e7eb;
+}
+
+/* بخش متن */
+.textSide {
+  flex: 1;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.title {
+  font-size: 2.5rem; /* 40px */
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 1rem; /* 16px */
+  color: #a0a0a0;
+  line-height: 1.6;
+}
+
+/* بخش گرید لوگوها */
+.gridSide {
+  flex: 1.5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grid {
+  display: grid;
+  /* 
+    این خط به صورت خودکار تعداد ستون‌ها را بر اساس فضای موجود تنظیم می‌کند.
+    هر ستون حداقل 110 پیکسل و حداکثر 1 واحد از فضای موجود را اشغال می‌کند.
+  */
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 16px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #2a2a2a;
+  border-radius: 10px;
+  aspect-ratio: 1 / 1; /* این باعث می‌شود همیشه مربع بماند */
+  transition: all 0.3s ease-in-out;
+}
+
+.logo {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+  /* افکت بی‌رنگ و کم‌نور کردن لوگو در حالت عادی */
+  filter: grayscale(100%) brightness(0.6);
+  opacity: 0.7;
+  transition: all 0.3s ease-in-out;
+}
+
+/* --- افکت‌های هاور --- */
+
+.tile:hover {
+  background-color: #5865f2; /* رنگ آبی مشابه عکس (می‌توانید تغییر دهید) */
+  transform: scale(1.05); /* کمی بزرگنمایی برای جذابیت بیشتر */
+}
+
+.tile:hover .logo {
+  /* در حالت هاور، فیلترها را حذف می‌کنیم تا لوگو به حالت اصلی برگردد */
+  filter: none;
+  opacity: 1;
+}
+
+
+/* --- واکنش‌گرایی برای موبایل --- */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .textSide {
+    max-width: 100%;
+    align-items: center;
+  }
+
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+  }
+}

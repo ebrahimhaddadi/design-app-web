@@ -1,0 +1,157 @@
+.container {
+  width: 100%;
+  background-color: #1a1a1a; /* رنگ پس‌زمینه تیره */
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.mainTitle {
+  color: #f0f0f0;
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+}
+
+.servicesRow {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* برای نمایش بهتر در موبایل */
+  gap: 0; /* گپ توسط divider مدیریت می‌شود */
+  width: 100%;
+  max-width: 1200px;
+}
+
+.serviceCard {
+  flex: 1;
+  min-width: 240px; /* حداقل عرض برای هر کارت */
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  transition: background-color 0.4s ease;
+}
+
+/* جداکننده عمودی */
+.serviceCard:not(.lastCard)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 20%;
+  bottom: 20%;
+  width: 1px;
+  background-color: rgba(255, 255, 255, 0.15);
+  transition: opacity 0.4s ease;
+}
+
+.contentWrapper {
+  text-align: center;
+}
+
+.visibleContent {
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.iconWrapper {
+  margin-bottom: 20px;
+  transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.icon {
+  color: #8A63D2; /* رنگ بنفش آیکون */
+  width: 50px;
+  height: 50px;
+}
+
+.cardTitle {
+  color: #d1d5db;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+/* محتوای مخفی */
+.hiddenContent {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -40%); /* شروع کمی بالاتر برای افکت بهتر */
+  width: 90%;
+  opacity: 0;
+  pointer-events: none; /* جلوگیری از تعامل در حالت مخفی */
+  transition: opacity 0.4s ease 0.1s, transform 0.4s ease;
+}
+
+.summary {
+  color: #9ca3af;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.readMoreLink {
+  color: #a389e0;
+  text-decoration: none;
+  font-weight: 600;
+  position: relative;
+  padding-bottom: 4px;
+}
+/* خط زیر لینک */
+.readMoreLink::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background-color: #a389e0;
+  transition: width 0.3s ease;
+}
+
+/* --- افکت‌های Hover --- */
+
+.serviceCard:hover {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.serviceCard:hover::after {
+  opacity: 0; /* محو کردن جداکننده هنگام هاور */
+}
+
+/* پنهان کردن محتوای اولیه هنگام هاور */
+.serviceCard:hover .visibleContent {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+/* نمایش محتوای مخفی هنگام هاور */
+.serviceCard:hover .hiddenContent {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+}
+
+.readMoreLink:hover::after {
+  width: 100%;
+}
+
+
+/* --- استایل‌های رسپانسیو --- */
+@media (max-width: 992px) {
+  .serviceCard:not(.lastCard)::after {
+    display: none; /* حذف جداکننده‌ها در صفحات کوچک */
+  }
+  .serviceCard {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .serviceCard.lastCard {
+    border-bottom: none;
+  }
+  .servicesRow {
+    flex-direction: column;
+  }
+}

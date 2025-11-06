@@ -1,0 +1,116 @@
+.container {
+  width: 63%;
+  /* padding: 40px 0;    */
+  background-color: #1a1a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+  
+}
+
+.scrollContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  overflow-x: auto;
+  /* این دو خط اسکرول را نرم و کارتی می‌کنند */
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 var(--side-space);
+  /* مخفی کردن اسکرول بار */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollContainer::-webkit-scrollbar {
+  display: none;
+}
+
+/* تعریف متغیرهای CSS برای مدیریت آسان‌تر اندازه و فاصله */
+:root {
+  --item-width: 78vw;
+  --side-space: calc((100vw - var(--item-width)) / 2);
+}
+
+.card {
+  width: var(--item-width);
+  flex-shrink: 0;
+  aspect-ratio: 16 / 10;
+  border-radius: 18px;
+  overflow: hidden;
+  background-color: #111;
+  position: relative; /* برای لایه‌های رویی ضروری است */
+  scroll-snap-align: start; /* هر کارت به ابتدای ویوپورت می‌چسبد */
+  transition: transform 0.1s linear; /* برای انیمیشن نرم‌تر */
+}
+
+.image {
+  width: 130%; /* کمی بزرگتر برای افکت پارالاکس */
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  left: -9%; /* برای مرکز کردن تصویر بزرگ شده */
+  z-index: 1; /* زیر همه لایه‌ها */
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6) 0%, transparent 50%, rgba(0, 0, 0, 0.1) 100%);
+  z-index: 2; /* روی عکس، زیر محتوا */
+}
+
+.bottomContent {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 3;
+  padding: 1.5rem;
+  transition: opacity 0.3s ease-in-out;
+  user-select: none; /* جلوگیری از انتخاب متن هنگام اسکرول */
+  /* برای چیدمان عنوان و بج در یک ردیف */
+  display: flex;
+  align-items: center;
+  gap: 1rem; /* فاصله بین عنوان و بج */
+  flex-wrap: wrap; /* در صورت کمبود جا، زیر هم بروند */
+}
+
+.title {
+  font-size: 1.7rem;
+  font-weight: 800;
+  margin: 0;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* استایل جدید برای Badge */
+.badge {
+  background-color: #A76B3E; /* رنگ بنفش مشابه تصویر */
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  white-space: nowrap; /* جلوگیری از شکستن متن بج */
+}
+
+.badge:hover {
+  background-color: #6a4de5; /* کمی تیره‌تر هنگام هاور */
+}
+
+.spacer {
+  width: var(--side-space);
+  flex-shrink: 0;
+}
+
+/* رسپانسیو برای دسکتاپ */
+@media (min-width: 1200px) {
+  :root {
+    --item-width: 936px; /* اندازه ثابت در دسکتاپ */
+    /* فاصله کناری را بر اساس درصد محاسبه می‌کنیم تا همیشه وسط باشد */
+    --side-space: calc((100% - var(--item-width)) / 2);
+  }
+}

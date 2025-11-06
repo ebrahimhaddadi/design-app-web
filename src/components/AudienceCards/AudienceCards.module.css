@@ -1,0 +1,141 @@
+/* کانتینر اصلی بخش */
+.wrapper {
+  width: 100%;
+  background-color: #0c0d0e; /* پس‌زمینه تیره برای کنتراست */
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px; /* فاصله بین عنوان و گرید کارت‌ها */
+  overflow: hidden; /* جلوگیری از هرگونه اسکرول ناخواسته */
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* 
+  گرید اصلی که چیدمان V شکل را می‌سازد.
+  این بخش اصلاح شده است تا شکل V مشخص‌تر باشد.
+*/
+.gridContainer {
+  display: grid;
+  /* 
+    تغییر کلیدی: ستون‌های کناری حداقل 280 پیکسل و ستون وسط اتوماتیک.
+    این کار باعث ایجاد فاصله و فرم V باز می‌شود.
+  */
+  grid-template-columns: minmax(280px, 1fr) auto minmax(280px, 1fr);
+  grid-template-rows: auto auto auto;
+  
+  /* افزایش فاصله: 30 پیکسل عمودی، 50 پیکسل افقی */
+  gap: 30px 50px; 
+  
+  width: 100%;
+  max-width: 1100px; /* افزایش عرض کلی برای جا دادن چیدمان بازتر */
+  
+  /* تعریف مناطق برای قرارگیری دقیق کارت‌ها */
+  grid-template-areas:
+    "topLeft . topRight"
+    "middleLeft . middleRight"
+    ". bottomCenter .";
+}
+
+/* استایل عمومی هر کارت */
+.card {
+  background-color: #232323;
+  color: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  min-height: 120px; /* ارتفاع حداقلی برای زیبایی و تراز بودن */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* محتوا را در مرکز کارت قرار می‌دهد */
+}
+
+/* افکت هاور روی کارت: کمی بالا می‌آید و بوردر رنگی می‌گیرد */
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #7b5cff; /* رنگ بنفش برای بوردر */
+  box-shadow: 0 10px 20px rgba(123, 92, 255, 0.2);
+}
+
+/* عنوان هر کارت */
+.cardTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0;
+  color: #e3b76a; /* رنگ طلایی برای جلوه بیشتر */
+  /* اطمینان از اینکه متن فضای کافی دارد و نمی‌لرزد */
+  min-height: 2.5rem; /* ارتفاع حداقلی برای جلوگیری از پرش هنگام انیمیشن */
+  display: flex;
+  align-items: center;
+}
+
+/* استایل توضیحات که در حالت عادی مخفی است */
+.description {
+  color: #b0b0b0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  max-height: 0; /* در حالت عادی کاملاً مخفی */
+  opacity: 0;
+  overflow: hidden;
+  /* انیمیشن نرم برای ظاهر شدن */
+  transition: max-height 0.4s ease-out, opacity 0.4s ease-out, margin-top 0.4s ease-out;
+}
+
+/* وقتی روی کارت هاور می‌شود، توضیحات به نرمی نمایش داده می‌شود */
+.card:hover .description {
+  opacity: 1;
+  max-height: 150px; /* ارتفاع کافی برای نمایش کامل متن */
+  margin-top: 16px; /* ایجاد فاصله از عنوان */
+}
+
+/* 
+  واکنش‌گرایی برای موبایل (صفحه‌های با عرض کمتر از 768 پیکسل)
+  چیدمان V-شکل به یک ستون ساده تبدیل می‌شود.
+*/
+@media (max-width: 768px) {
+  .title {
+    font-size: 1.8rem;
+  }
+  
+  .gridContainer {
+    display: flex;
+    flex-direction: column; /* کارت‌ها را زیر هم می‌چیند */
+    gap: 16px;
+    grid-template-areas: none; /* غیرفعال کردن مناطق گرید در موبایل */
+  }
+
+  /* در موبایل، کارت‌ها دیگر به منطقه گرید خاصی تعلق ندارند */
+  .card {
+    grid-area: unset !important; 
+  }
+}
+/* ... استایل‌های دیگر ... */
+
+/* عنوان هر کارت (این بخش به طور کامل اصلاح شده است) */
+.cardTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #e3b76a;
+  
+  /* --- تغییرات کلیدی برای حل مشکل بهم‌ریختگی --- */
+  width: 100%;                  /* عرض کامل والد را بگیرد */
+  min-height: 54px;             /* ارتفاع حداقلی برای جا دادن دو خط متن و جلوگیری از پرش */
+  display: flex;                /* برای تراز عمودی */
+  align-items: center;          /* متن را در مرکز ارتفاع قرار می‌دهد */
+  margin-bottom: 0;
+  
+  /* --- جلوگیری از بیرون زدن متن --- */
+  overflow: hidden;             /* متن اضافی را مخفی کن */
+  text-overflow: ellipsis;      /* در صورت لزوم سه نقطه (...) نمایش بده */
+  white-space: normal;          /* اجازه می‌دهد متن در چند خط نمایش داده شود (اگر نیاز بود) */
+}
+
+/* ... بقیه استایل‌های فایل ... */

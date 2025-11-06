@@ -1,0 +1,207 @@
+/* فایل: Browse.module.css */
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #121212;
+  color: #e0e0e0;
+  position: relative;
+  overflow: hidden;
+}
+
+.backgroundGradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 400px;
+  background: radial-gradient(circle, rgba(161, 0, 255, 0.2) 0%, rgba(18, 18, 18, 0) 70%);
+  z-index: 0;
+}
+
+.mainContent {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(161, 0, 255, 0.5);
+}
+
+.filterSection {
+  background-color: rgba(30, 30, 30, 0.8);
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 40px;
+  backdrop-filter: blur(5px);
+}
+
+.filterForm {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.filterField {
+  display: flex;
+  flex-direction: column;
+}
+
+.filterLabel {
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  color: #b0b0b0;
+}
+
+.filterSelect,
+.filterInput {
+  width: 100%;
+  padding: 10px;
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 6px;
+  color: #e0e0e0;
+  font-size: 1rem;
+}
+
+.filterInput::placeholder {
+  color: #777;
+}
+
+.actionButtons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.searchButton,
+.resetButton {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.searchButton {
+  background-color: #a100ff;
+  color: #fff;
+}
+
+.searchButton:hover {
+  background-color: #8a00d6;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(161, 0, 255, 0.4);
+}
+
+.resetButton {
+  background-color: #444;
+  color: #ccc;
+}
+
+.resetButton:hover {
+  background-color: #555;
+}
+
+.itemsContainer {
+  margin-top: 20px;
+}
+
+.resultsHeader {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.resultsCount {
+  font-size: 1rem;
+  color: #b0b0b0;
+}
+
+.itemsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background-color: #1e1e1e;
+  border-radius: 8px;
+  padding: 20px;
+  border: 1px solid #333;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.cardTitle {
+  font-size: 1.4rem;
+  color: #a100ff;
+  margin-bottom: 16px;
+}
+
+.cardText {
+  color: #ccc;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.cardText strong {
+  color: #e0e0e0;
+}
+
+.cardLink {
+  margin-top: auto; /* Pushes the link to the bottom */
+  padding: 10px;
+  text-align: center;
+  background-color: #333;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.2s;
+}
+
+.cardLink:hover {
+  background-color: #a100ff;
+}
+
+.loadingSpinner, .noResults {
+  text-align: center;
+  padding: 50px;
+  font-size: 1.2rem;
+  color: #888;
+}
+
+.spinner {
+  border: 4px solid rgba(255, 255, 255, 0.1);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border-left-color: #a100ff;
+  animation: spin 1s ease infinite;
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

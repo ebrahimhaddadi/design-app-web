@@ -1,0 +1,42 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  opacity: 0; /* حالت اولیه: مخفی */
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.text {
+  font-size: 1rem;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Animation States */
+.fadeIn { opacity: 1; }
+.slideInLeft { opacity: 1; transform: translateX(0); }
+.scaleUp { opacity: 1; transform: scale(1); }
+.rotateIn { opacity: 1; transform: rotate(0); }
+.bounceIn { opacity: 1; transform: translateY(0); }
+.slideInBottom { opacity: 1; transform: translateY(0); }
+
+/* Initial Hidden States */
+.card.slideInLeft { transform: translateX(-50px); }
+.card.scaleUp { transform: scale(0.5); }
+.card.rotateIn { transform: rotate(-90deg); }
+.card.bounceIn { transform: translateY(50px); }
+.card.slideInBottom { transform: translateY(50px); }

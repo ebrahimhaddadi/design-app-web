@@ -1,0 +1,78 @@
+/* LoopingBanner.module.css */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%; /* بهتر است عرض کامل باشد و والد آن را کنترل کند */
+  min-height: 180px;
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  background-color: #1a1a1a; /* رنگ پس‌زمینه کمی روشن‌تر از سیاه خالص */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* انیمیشن محو و ظاهر شدن */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  /* اعمال انیمیشن */
+  animation-name: fadeIn;
+  animation-timing-function: ease-out;
+  /* animation-duration در کامپوننت به صورت inline ست می‌شود */
+}
+
+.title {
+  font-size: 1.75rem; /* کمی بزرگتر برای تاکید بیشتر */
+  font-weight: 700;
+  margin: 0;
+  max-width: 90%; /* برای جلوگیری از چسبیدن به لبه‌ها در متون طولانی */
+}
+
+.button {
+  padding: 0.6rem 1.5rem;
+  border: none;
+  border-radius: 9999px; /* گرد کامل */
+  color: #111827; /* رنگ متن تیره برای کنتراست بهتر */
+  font-weight: 700;
+  cursor: pointer;
+  width: 160px;
+  font-size: 1.2rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* رسپانسیو برای موبایل */
+@media (max-width: 768px) {
+  .title {
+    font-size: 1.4rem;
+  }
+  .button {
+    font-size: 1rem;
+    width: 140px;
+  }
+}

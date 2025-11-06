@@ -1,0 +1,394 @@
+{
+  "navbar": {
+    "home": "خانه",
+    "about": "درباره ما",
+    "services": "خدمات",
+    "technologies": "فناوری‌ها",
+    "properties": "املاک",
+    "marketInsights": "بینش بازار",
+    "joinOurTeam": "به تیم ما بپیوندید",
+    "contact": "تماس",
+    "ai": "هوش مصنوعی",
+    "product":"محصولات",
+    "projects":"پروژه ها",
+     "designer":"طراحان",
+    "store":"فروشگاه"
+
+  },
+  "drawer": {
+    "home": "خانه",
+    "explore": "کاوش",
+    "about": "درباره ما",
+    "services": "خدمات",
+    "technologies": "فناوری‌ها",
+    "properties": "املاک",
+    "marketInsights": "بینش بازار",
+    "joinOurTeam": "به تیم ما بپیوندید",
+    "contact": "تماس",
+    "ai": "هوش مصنوعی",
+    "product":"محصولات",
+    "blog":"وبلاگ",
+    "projects":"پروژه ها",
+     "designer":"طراحان",
+    "store":"فروشگاه"
+
+  },
+  "home":{
+    "by-using-the-latest-technologies-to":"با بکارگیری آخرین تکنولوژیها به",
+    "we-help-you-to-be-more-comfortable-and":"شما کمک میکنیم تا راحت تر و با ",
+    "high-quality-for-a-safe-and-secure-home":"کیفیت باال برای خانه ای امن و",
+    "make-a-beautiful-decision":"زیبا تصمیم گیری کنید.",
+    "interior-design":"طراحی داخلی",
+    "request-for-advice":"درخواست مشاوره",
+    "features":"ویژگی ها",
+    "who-uses-our-product":"?چه کسانی از محصول ما استفاده میکنند",
+    "product-diversity":"تنوع محصولات ",
+    "hero_title_prefix": "متخصص در",
+    "looping_banner_items": [
+      {
+        "key": "interior_design",
+        "title": "طراحی داخلی ساختمان",
+        "button_text": "طراحی",
+        "button_color": "#3b82f6"
+      },
+      {
+        "key": "design_consulting",
+        "title": "مشاوره تخصصی طراحی",
+        "button_text": "مشاوره",
+        "button_color": "#ec4899"
+      },
+      {
+        "key": "architecture",
+        "title": "معماری نوین ساختمان",
+        "button_text": "معماری",
+        "button_color": "#8b5cf6"
+      },
+      {
+        "key": "store",
+        "title": "فروشگاه تجهیزات و متریال",
+        "button_text": "خرید",
+        "button_color": "#10b981"
+      },
+      {
+        "key": "smart_building",
+        "title": "هوشمندسازی ساختمان شما",
+        "button_text": "هوشمند",
+        "button_color": "#f59e0b"
+      }
+    ],
+      "interior_design": "طراحی داخلی",
+    "request_for_advice": "درخواست مشاوره"
+  
+  },
+   "search": {
+    "search": "جستجو",
+    "clear": "پاک‌کردن",
+    "interiorDesign": "طراحی داخلی",
+    "furniture": "مبلمان",
+    "architecture": "معماری"
+  },
+  "common": { "readMore": "نمایش جزئیات" },
+    "partners": {
+    "title": "همکاران مورد اعتماد ما",
+    "description": "ما مفتخریم با رهبران و نوآوران صنعت همکاری می‌کنیم. این همکاری‌ها نه تنها تعهد ما به کیفیت را نشان می‌دهد، بلکه راه‌حل‌های ما را نیز غنی‌تر می‌کند."
+  },
+  "status": {
+    "security-easeOfSelection": "امنیت و سهولت انتخاب",
+    "ai-based": "مبتنی بر هوش مصنوعی",
+    "realHomeAppliancesSelection": "انتخاب واقعی لوازم خانگی",
+    "connectionWithFamousIranianDesigners": "ارتباط با طراحان معروف ایران",
+    "customerSentimentAnalysis": "تحلیل احساسات مشتری",
+    "appropriate-time-costEffective": "زمان مناسب و هزینه مقرون به صرفه"
+    
+  },
+  "vshape": {
+    "designCompanies": "شرکتهای طراحی",
+    "interiorDesignCustomer": "مشتری طراحی داخلی",
+    "freelanceDesigners": "طراحان آزاد",
+    "furnitureStore": "فروشگاه مبل و لوازم منزل",
+    "homeDecorationCustomers": "مشتریان دکوراسیون منزل"
+  },
+  
+  "footer": {
+    "title": "چرا ما را انتخاب کنید؟",
+    "point1": "داده های شما محرمانه میماند",
+    "point2": "استفاده از آخرین تکنولوژی",
+    "point3": "اطمینان مشتری",
+    "point4": "متن بعدی",
+    "logo": "لوگو",
+    "contactUs": "ارتباط با ما",
+    "aboutUs": "درباره ما",
+    "projects": "پروژه ها",
+    "address": "آدرس",
+    "email": "ایمیل",
+    "phoneNumber": "شماره تماس",
+     "quickLinks":"دسترسی آسان"
+    },
+  "designers": {
+    "locations.all": "همه مکان‌ها",
+    "reraNumber": "شماره RERA",
+    "nationality.all": "همه ملیت‌ها",
+    "highestTransactions": "بالاترین معاملات",
+    "transactions": "معاملات",
+    "value": "ارزش",
+    "whatsapp": "WhatsApp",
+    "call": "تماس"
+  },
+   "help_areas": {
+    "title": "در چه زمینه‌ای می‌توانیم کمک کنیم؟",
+    "interior_design": "طراحی داخلی",
+    "decoration": "دکوراسیون",
+    "smart_building": "هوشمندسازی ساختمان",
+    "green_home": "خانه سبز",
+    "architecture": "معماری ساختمان",
+    "bms": "مدیریت هوشمند ساختمان",
+    "supply_shops": "فروشگاه‌های تأمین کالا"
+  },
+   "dir": {
+    "locations": "مناطق",
+    "rera": "شماره RERA",
+    "rera_ph": "مثلاً 27571",
+    "nationality": "ملیت",
+    "sort": "مرتب‌سازی",
+    "highest_tx": "بیشترین تراکنش",
+    "transactions": "تراکنش",
+    "value": "ارزش",
+    "call": "تماس",
+    "title": {
+      "Sales Manager": "مدیر فروش",
+      "Managing Director": "مدیر ارشد"
+    },
+    "lang": {
+      "English": "انگلیسی",
+      "Hindi": "هندی",
+      "Arabic": "عربی",
+      "Urdu": "اردو"
+    }
+  },
+   "request_design": {
+    "title": "گزینه مورد نظر را انتخاب کنید:",
+    "options": {
+      "house": "خانه",
+      "store": "مغازه",
+      "gym": "باشگاه",
+      "hall": "تالار",
+      "villa": "ویلا",
+      "open_space": "فضای باز",
+      "cafe_rest": "کافه و رستوران",
+      "pool": "استخر",
+      "expo": "نمایشگاه",
+      "office": "دفترکار"
+    }
+  },
+  "auth":{
+  "welcome": "به وب‌سایت تخصصی طراحان خوش آمدید",
+  "contactNumber": "شماره تماس / ایمیل",
+  "password": "رمز عبور",
+  "confirmPassword": "تأیید رمز عبور",
+  "areYouManufacturer": "آیا شما سازنده هستید؟",
+  "yes": "بله",
+  "no": "خیر",
+  "remember": "مرا به خاطر بسپار",
+  "login": "ورود",
+  "register": "ثبت‌نام",
+  "or": "یا",
+  "withGoogle": "ورود با گوگل",
+  "withWhatsapp": "ورود با واتس‌اپ",
+  "haveAccount": "حساب کاربری ندارید؟",
+  "createOne": "یک حساب ایجاد کنید",
+  "alreadyHaveAccount": "قبلاً حساب ساخته‌اید؟",
+  "goLogin": "وارد شوید",
+  "lang": "زبان",
+  "do-you-have-an-account":"آیا حساب کاربری دارید؟"
+
+  },
+  "services": {
+      "sectionTitle": "خدمات ما",
+    "interiorDesign": {
+      "title": "طراحی داخلی",
+      "summary": "فضای خود را با طراحی‌های داخلی خلاقانه و کاربردی ما متحول کنید. ما زیبایی و عملکرد را برای ایجاد محیطی دلنشین ترکیب می‌کنیم."
+    },
+    "architecture": {
+      "title": "معماری",
+      "summary": "از ایده‌پردازی تا اجرای نقشه‌های دقیق معماری، تیم ما پروژه‌هایی پایدار و چشم‌نواز را برای آینده شما خلق می‌کند."
+    },
+    "store": {
+      "title": "فروشگاه",
+      "summary": "مجموعه‌ای منتخب از بهترین متریال‌ها و عناصر دکوراتیو را برای تکمیل پروژه خود از فروشگاه ما تهیه کنید."
+    },
+    "consultation": {
+      "title": "مشاوره",
+      "summary": "کارشناسان ما آماده‌اند تا در تمام مراحل، از انتخاب سبک تا اجرای نهایی، راهنمایی‌های تخصصی به شما ارائه دهند."
+    },
+    "title": "خدماتی که ارائه می‌دهیم",
+    "description": "در Cube10، ما اولویت را به راه‌حل‌های کارشناسی بدون سازش بر هزینه می‌دهیم. مدیریت کلاس جهانی ما به طور seamless با تیمی که از هاب‌های فناوری برتر در بازارهای نوظهور sourced شده ادغام می‌شود. متمایز از هر دو freelancer و استودیوهای سنتی، ما به طور مداوم کیفیت top-notch ارائه می‌دهیم. هر راه‌حل نوآورانه‌ای که ارائه می‌دهیم برای اولویت‌بندی نیازهای منحصر به فرد شما tailored شده است.",
+    "managedProjects": {
+      "title": "پروژه‌های مدیریت شده",
+      "description": "از expertise سطح senior ما برای اجرای initiatives پیچیده استفاده کنید. ما فقط پروژه‌های توسعه application شما را مدیریت نمی‌کنیم، ما partnership‌ای focused بر driving کسب‌وکار شما به forefront موفقیت forge می‌کنیم."
+    },
+    "ideationDesign": {
+      "title": "ایده‌پردازی و طراحی",
+      "description": "به دنیای mastery طراحی Cube10 delve کنید. Ideation و Design در Cube10 فقط درباره ایجاد visuals stunning نیست؛ این یک process intricate از understanding و channeling تجربیات کاربر است که به interactions کاربر memorable ترجمه می‌شود، با empathizing."
+    },
+    "staffAugmentation": {
+      "title": "افزایش نیروی کار",
+      "description": "در Cube10، Staff Augmentation فقط درباره expanding اندازه تیم شما نیست؛ درباره ensuring است که talent مناسب را دقیقاً وقتی نیاز دارید داشته باشید. بدون overheads سنتی."
+    },
+    "showMore": "نمایش بیشتر",
+    "form": {
+      "projectIdea": "ایده پروژه خفن داری؟",
+      "letsTalk": "بیا حرف بزنیم",
+      "namePlaceholder": "نام من",
+      "ideation": "ایده‌پردازی",
+      "staffAugmentation": "افزایش نیروی کار",
+      "managedProjects": "پروژه‌های مدیریت شده",
+      "consultation": "مشاوره",
+      "projectDescription": "جزئیات بیشتر توصیف پروژه.",
+      "emailPlaceholder": "با من تماس بگیر ایمیل شما",
+      "haveMeeting": "ترجیح می‌دهی جلسه داشته باشیم",
+      "submit": "ارسال"
+    }
+  },
+  "projects": {
+    "listView": "نمایش لیست",
+    "liveNow": "حالا زنده",
+    "loveTrain": {
+      "title": "به مسابقات جمع‌آوری資金 بپیوندید",
+      "category": "قطار عشق جمع‌آوری資金"
+    },
+    "supportCause": "از علت مورد علاقه خود حمایت کنید",
+    "winPrizes": "جوایز شگفت‌انگیز برنده شوید",
+    "ninja": {
+      "title": "نینجا",
+      "category": "املاک و مستغلات"
+    },
+    "cuttingEdge": {
+      "title": "لبه برنده",
+      "category": "غذا و نوشیدنی"
+    },
+    "orbit": {
+      "title": "مداری",
+      "category": "رسانه‌های اجتماعی"
+    },
+    "beshknow": {
+      "title": "رادیو بشکنو",
+      "category": "سرگرمی"
+    },
+    "virtualVC": {
+      "title": "VC مجازی",
+      "category": "سرمایه‌گذاری خطرپذیر"
+    },
+     "contact": {
+    "title": "اطلاعات تماس",
+    "phoneValue": "+۹۷۱ ۵۴ ۵۴۵ ۱۰۰۰",
+    "emailValue": "info@evianproperties.ae",
+    "officeValue": "۱۹۱۵، برج بلو بی، بیزنس بی، دبی، امارات",
+    "hoursValue": "دوشنبه تا جمعه: ۹ صبح – ۷ عصر\nشنبه: ۱۰ صبح – ۴ عصر",
+    "officeCaption": "آدرس دفتر ما\n۱۹۱۵، برج بلو بی، بیزنس بی",
+    "formTitle": "برای ما پیام بفرستید",
+    "formSubtitle": "ما ظرف ۲۴ ساعت به شما پاسخ می‌دهیم",
+    "firstNamePlaceholder": "نام شما",
+    "lastNamePlaceholder": "نام خانوادگی شما",
+    "emailPlaceholder": "ایمیل شما",
+    "phonePlaceholder": "شماره تماس شما",
+    "messagePlaceholder": "درباره نیازهای ملکی یا علایق کاری‌تان بگویید...",
+    "sendButton": "ارسال پیام"
+  }
+  },
+  "stats": {
+    "projects": {
+      "title": "پروژه‌ها",
+      "caption": "پروژه‌های موفق انجام شده"
+    },
+    "customers": {
+      "title": "رضایت مشتری",
+      "caption": "مشتریان راضی از خدمات ما"
+    },
+    "awards": {
+      "title": "جوایز",
+      "caption": "جوایز ملی و بین‌المللی"
+    }
+  },
+   "partners2": {
+    "title": "شرکای ما",
+    "description": "همکاران ما شرکت‌های طراحی متخصص و فروشگاه‌های معتبری هستند که با سابقه طولانی در ارائه خدمات مختلف، رضایت مشتری را در اولویت کار خود قرار داده‌اند."
+  },
+   "features": {
+    "title": "ویژگی‌های اپلیکیشن",
+    "security": "امنیت و سهولت انتخاب",
+    "ai_based": "مبتنی بر هوش مصنوعی",
+    "real_selection": "انتخاب واقعی لوازم خانگی",
+    "designers_connection": "ارتباط با طراحان معروف ایران",
+    "sentiment_analysis": "تحلیل احساسات مشتری",
+    "cost_effective": "زمان مناسب و هزینه مقرون به صرفه"
+  },
+  "audience": {
+    "sectionTitle": "مخاطبان اصلی ما چه کسانی هستند؟",
+    "interiorDesignClient": {
+      "title": "مشتری طراحی داخلی",
+      "description": "افرادی که به دنبال طراحی حرفه‌ای و یکپارچه برای فضای داخلی منزل یا محل کار خود هستند."
+    },
+    "homeDecorCustomers": {
+      "title": "مشتریان دکوراسیون منزل",
+      "description": "کاربرانی که قصد تغییر یا بهبود دکوراسیون منزل خود را دارند و به دنبال ایده‌ها و محصولات جدید می‌گردند."
+    },
+    "designFirms": {
+      "title": "شرکت‌های طراحی",
+      "description": "شرکت‌های معماری و طراحی داخلی که از پلتفرم ما برای مدیریت پروژه‌ها و ارتباط با مشتریان استفاده می‌کنند."
+    },
+    "furnitureStores": {
+      "title": "فروشگاه مبل و لوازم منزل",
+      "description": "فروشگاه‌هایی که محصولات خود را برای انتخاب و مشاهده در فضاهای طراحی شده به نمایش می‌گذارند."
+    },
+    "freelanceDesigners": {
+      "title": "طراحان آزاد",
+      "description": "طراحان مستقلی که برای نمایش نمونه کارها، جذب پروژه و همکاری با دیگران از ابزارهای ما بهره می‌برند."
+    }
+  },
+   "footer2": {
+    "whyUsTitle": "چرا ما را انتخاب کنید؟",
+    "confidential": "حفظ حریم خصوصی اطلاعات شما",
+    "latestTech": "استفاده از آخرین تکنولوژی‌ها",
+    "assurance": "اطمینان خاطر مشتری",
+    "nextText": "متن بعدی",
+    "quickLinks": "لینک‌های سریع",
+    "contactUs": "تماس با ما",
+    "aboutUs": "درباره ما",
+    "projects": "پروژه‌ها",
+    "services": "خدمات",
+    "service1": "طراحی داخلی",
+    "service2": "مشاوره دکوراسیون",
+    "service3": "بازسازی",
+    "address": "آدرس شرکت شما",
+    "phoneNumber": "۰۲۱-۱۲۳۴۵۶۷۸",
+    "email": "info@yourdomain.com"
+  },
+  "browse": {
+    "sofa": {
+      "title": "مرور و جستجوی مبل‌ها",
+      "style": "سبک",
+      "allStyles": "همه سبک‌ها",
+      "size": "اندازه",
+      "allSizes": "همه اندازه‌ها",
+      "color": "رنگ",
+      "allColors": "همه رنگ‌ها",
+      "material": "جنس",
+      "allMaterials": "همه جنس‌ها",
+      "minPrice": "حداقل قیمت",
+      "maxPrice": "حداکثر قیمت",
+      "pricePlaceholder": "مثلا: 5000000",
+      "search": "جستجو",
+      "reset": "بازنشانی",
+      "resultsCount": "{{count}} نتیجه یافت شد",
+      "sofaTitle": "مبل {{style}} سایز {{size}}",
+      "price": "قیمت",
+      "capacity": "ظرفیت",
+      "people": "نفر",
+      "viewProduct": "مشاهده محصول",
+      "noResults": "هیچ نتیجه‌ای مطابق با فیلترهای شما یافت نشد."
+    }
+  },
+  "currency": {
+      "toman": "تومان"
+  }
+}

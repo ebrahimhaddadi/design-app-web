@@ -1,0 +1,121 @@
+/* ساختار کلی کاملا مشابه FeaturesCarousel است */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.container.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #e0e0e0;
+}
+
+.navButtons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.navButton {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navButton:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+.carouselWrapper {
+  position: relative;
+}
+
+.scrollContainer {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 20px;
+  padding-bottom: 20px; /* برای زیبایی اسکرول‌بار */
+  scrollbar-width: none; /* Firefox */
+}
+
+.scrollContainer::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, and Opera */
+}
+
+.card {
+  flex: 0 0 calc(33.333% - 14px); /* نمایش ۳ آیتم در دسکتاپ */
+  scroll-snap-align: start;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #2a2a2a; /* رنگ پس‌زمینه در حین لود شدن تصویر */
+  height: 220px; /* ارتفاع ثابت برای کارت‌ها */
+  opacity: 0;
+  transform: scale(0.95);
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* تصویر کل کادر را بدون تغییر نسبت پر می‌کند */
+  transition: transform 0.4s ease-out;
+}
+
+.card:hover .image {
+  transform: scale(1.05); /* افکت زوم روی هاور */
+}
+
+
+/* Media Queries برای واکنش‌گرایی */
+@media (max-width: 992px) {
+  .card {
+    flex-basis: calc(50% - 10px); /* نمایش ۲ آیتم در تبلت */
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 1rem;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+  .card {
+    flex-basis: 85%; /* نمایش ۱ آیتم (و بخشی از بعدی) در موبایل */
+    scroll-snap-align: center; /* وسط‌چین کردن آیتم فعال در موبایل */
+  }
+}

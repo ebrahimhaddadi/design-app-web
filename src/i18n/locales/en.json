@@ -1,0 +1,391 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "technologies": "Technologies",
+    "properties": "Properties",
+    "marketInsights": "Market Insights",
+    "joinOurTeam": "Join Our Team",
+    "contact": "Contact",
+    "ai": "AI",
+    "product":"product",
+    "projects":"Projects",
+    "designer":"Designer",
+    "store":"Store"
+  },
+  "drawer": {
+    "home": "home",
+    "explore": "Explore",
+    "about": "About",
+    "services": "Services",
+    "technologies": "Technologies",
+    "properties": "Properties",
+    "marketInsights": "Market Insights",
+    "joinOurTeam": "Join Our Team",
+    "contact": "Contact",
+    "ai": "AI",
+    "product":"product",
+    "projects":"Projects",
+    "designer":"Designer",
+    "store":"Store"
+
+
+  },
+ "home":{
+    "by-using-the-latest-technologies-to":"By using the latest technologies to",
+    "we-help-you-to-be-more-comfortable-and":"We help you to be more comfortable and",
+    "high-quality-for-a-safe-and-secure-home":"High-quality for a safe and secure home",
+    "make-a-beautiful-decision":"Make a beautiful decision",
+    "interior-design":"Interior design",
+    "request-for-advice":"Request for advice",
+    "features":"Features",
+    "who-uses-our-product":"Who uses our product?",
+    "product-diversity":"Product diversity",
+     "hero_title_prefix": "Specializing in",
+    "looping_banner_items": [
+      {
+        "key": "interior_design",
+        "title": "Interior Building Design",
+        "button_text": "Design",
+        "button_color": "#3b82f6"
+      },
+      {
+        "key": "design_consulting",
+        "title": "Expert Design Consulting",
+        "button_text": "Consult",
+        "button_color": "#ec4899"
+      },
+      {
+        "key": "architecture",
+        "title": "Modern Architecture",
+        "button_text": "Architect",
+        "button_color": "#8b5cf6"
+      },
+      {
+        "key": "store",
+        "title": "Equipment & Materials Store",
+        "button_text": "Shop",
+        "button_color": "#10b981"
+      },
+      {
+        "key": "smart_building",
+        "title": "Your Smart Building Solution",
+        "button_text": "Smart",
+        "button_color": "#f59e0b"
+      }
+    ],
+      "interior_design": "Interior Design",
+    "request_for_advice": "Request for Advice"
+  },
+   "search": {
+    "search": "Search",
+    "clear": "Clear",
+    "interiorDesign": "Interior Design",
+    "furniture": "Furniture",
+    "architecture": "Architecture"
+  },
+  "common": { "readMore": "Read more" },
+  "partners": {
+    "title": "Our Trusted Partners",
+    "description": "We’re honored to collaborate with industry leaders and innovators. Our partnerships not only reflect our commitment to excellence but also enrich the solutions we provide."
+  },
+ "status": {
+    "security-easeOfSelection": "Security and Ease of Selection",
+    "ai-based": "AI-Based",
+    "realHomeAppliancesSelection": "Real Selection of Home Appliances",
+    "connectionWithFamousIranianDesigners": "Connection with Famous Iranian Designers",
+    "customerSentimentAnalysis": "Customer Sentiment Analysis",
+    "appropriate-time-costEffective": "Appropriate Time and Cost-Effective"
+  },
+ "vshape": {
+    "designCompanies": "Design Companies",
+    "interiorDesignCustomer": "Interior Design Customer",
+    "freelanceDesigners": "Freelance Designers",
+    "furnitureStore": "Furniture and Home Appliances Store",
+    "homeDecorationCustomers": "Home Decoration Customers"
+  },
+  "footer": {
+    "title": "Why Choose Us?",
+    "point1": "Your Data Remains Confidential",
+    "point2": "Using the Latest Technology",
+    "point3": "Customer Assurance",
+    "point4": "Next Text",
+    "logo": "Logo",
+    "contactUs": "Contact Us",
+    "aboutUs": "About Us",
+    "projects": "Projects",
+    "address": "Address",
+    "email": "Email",
+    "phoneNumber": "Phone Number",
+    "quickLinks":"quick Links"
+  },
+  "designers": {
+    "locations.all": "All Locations",
+    "reraNumber": "RERA Number",
+    "nationality.all": "All Nationalities",
+    "highestTransactions": "Highest Transactions",
+    "transactions": "Transactions",
+    "value": "Value",
+    "whatsapp": "WhatsApp",
+    "call": "Call"
+  },
+  "help_areas": {
+    "title": "Where can we help?",
+    "interior_design": "Interior Design",
+    "decoration": "Decoration",
+    "smart_building": "Smart Building",
+    "green_home": "Green Home",
+    "architecture": "Building Architecture",
+    "bms": "Building Management (BMS)",
+    "supply_shops": "Supply Stores"
+  },
+   "dir": {
+    "locations": "Locations",
+    "rera": "RERA Number",
+    "rera_ph": "e.g., 27571",
+    "nationality": "Nationality",
+    "sort": "Sort",
+    "highest_tx": "Highest Transactions",
+    "transactions": "Transactions",
+    "value": "Value",
+    "call": "Call",
+    "title": {
+      "Sales Manager": "Sales Manager",
+      "Managing Director": "Managing Director"
+    },
+    "lang": {
+      "English": "English",
+      "Hindi": "Hindi",
+      "Arabic": "Arabic",
+      "Urdu": "Urdu"
+    }
+  },
+   "request_design": {
+    "title": "Select your desired option:",
+    "options": {
+      "house": "Home",
+      "store": "Store",
+      "gym": "Gym",
+      "hall": "Banquet Hall",
+      "villa": "Villa",
+      "open_space": "Open Space",
+      "cafe_rest": "Cafe & Restaurant",
+      "pool": "Swimming Pool",
+      "expo": "Exhibition",
+      "office": "Office"
+    }
+  },
+  "auth":{
+  "welcome": "Welcome to our professional website",
+  "contactNumber": "Contact number / Email",
+  "password": "Password",
+  "confirmPassword": "Confirm password",
+  "areYouManufacturer": "Are you a manufacturer?",
+  "yes": "Yes",
+  "no": "No",
+  "remember": "Remember me",
+  "login": "Login",
+  "register": "Register",
+  "or": "or",
+  "withGoogle": "Continue with Google",
+  "withWhatsapp": "Continue with WhatsApp",
+  "haveAccount": "Don’t have an account?",
+  "createOne": "Create one",
+  "alreadyHaveAccount": "Already have an account?",
+  "goLogin": "Login here",
+  "lang": "Language",
+  "do-you-have-an-account":"Do you have an account?"
+  },
+  "services": {
+   
+    "title": "Services we provide",
+    "description": "At Cube10, we prioritize expert solutions without compromising on cost. Our world-class management seamlessly integrates with a team sourced from premier tech hubs in emerging markets. Distinct from both freelancers and traditional studios, we consistently deliver top-notch quality. Every innovative solution we offer is tailored to prioritize your unique needs.",
+    "managedProjects": {
+      "title": "Managed Projects",
+      "description": "Leverage our senior-level expertise as we execute intricate initiatives. We don't just manage your application development projects, we forge a partnership focused on driving your business to the forefront of success."
+    },
+    "ideationDesign": {
+      "title": "Ideation & Design",
+      "description": "Delve into the world of Cube10's design mastery. Ideation and Design at Cube10 isn't just about creating stunning visuals; it's an intricate process of understanding and channeling user experiences that translate into memorable user interactions, empathizing."
+    },
+    "staffAugmentation": {
+      "title": "Staff Augmentation",
+      "description": "At Cube10, Staff Augmentation isn't just about expanding your team's size; it's about ensuring you have the right talent, precisely when you need it. Without the overheads of traditional."
+    },
+    "showMore": "Show more",
+    "form": {
+      "projectIdea": "Have a cool project idea?",
+      "letsTalk": "Let's talk",
+      "namePlaceholder": "My name is",
+      "ideation": "Ideation",
+      "staffAugmentation": "Staff Augmentation",
+      "managedProjects": "Managed Projects",
+      "consultation": "Consultation",
+      "projectDescription": "More detail project description.",
+      "emailPlaceholder": "Get back to me Your Email",
+      "haveMeeting": "Rather have a meeting",
+      "submit": "Submit"
+    },
+       "sectionTitle": "Our Services",
+    "interiorDesign": {
+      "title": "Interior Design",
+      "summary": "Transform your space with our creative and functional interior designs. We combine beauty and performance to create a pleasant environment."
+    },
+    "architecture": {
+      "title": "Architecture",
+      "summary": "From ideation to detailed architectural plans, our team creates sustainable and striking projects for your future."
+    },
+    "store": {
+      "title": "Store",
+      "summary": "Source a curated collection of the finest materials and decorative elements to complete your project from our store."
+    },
+    "consultation": {
+      "title": "Consultation",
+      "summary": "Our experts are ready to provide you with specialized guidance at all stages, from style selection to final implementation."
+    }
+  },
+  "projects": {
+    "listView": "List View",
+    "liveNow": "Live Now",
+    "loveTrain": {
+      "title": "Join fundraising competitions",
+      "category": "Love Train Fundraising"
+    },
+    "supportCause": "Support your favorite cause",
+    "winPrizes": "Win amazing prizes",
+    "ninja": {
+      "title": "Ninja",
+      "category": "Real Estate"
+    },
+    "cuttingEdge": {
+      "title": "Cutting Edge",
+      "category": "Food and Beverage"
+    },
+    "orbit": {
+      "title": "Orbit",
+      "category": "Social Media"
+    },
+    "beshknow": {
+      "title": "Beshknow Radio",
+      "category": "Entertainment"
+    },
+    "virtualVC": {
+      "title": "Virtual VC",
+      "category": "Venture Capital"
+    }
+  },
+    "contact": {
+    "title": "Contact Information",
+    "phoneValue": "+971 54 545 1000",
+    "emailValue": "info@evianproperties.ae",
+    "officeValue": "1915, Bluebay Tower\nBusiness Bay, Dubai, UAE",
+    "hoursValue": "Mon – Fri: 9:00 AM – 7:00 PM\nSat: 10:00 AM – 4:00 PM",
+    "officeCaption": "Our Office Location\n1915, Bluebay Tower, Business Bay",
+    "formTitle": "Send us a message",
+    "formSubtitle": "We'll get back to you within 24 hours",
+    "firstNamePlaceholder": "Your first name",
+    "lastNamePlaceholder": "Your last name",
+    "emailPlaceholder": "your.email@example.com",
+    "phonePlaceholder": "+971 XX XXX XXXX",
+    "messagePlaceholder": "Tell us about your real estate needs or career interests...",
+    "sendButton": "Send Message"
+  },
+    "stats": {
+    "projects": {
+      "title": "Projects",
+      "caption": "Successful projects completed"
+    },
+    "customers": {
+      "title": "Customer Satisfaction",
+      "caption": "Happy clients with our services"
+    },
+    "awards": {
+      "title": "Awards Won",
+      "caption": "National & International awards"
+    }
+  },
+  "partners2": {
+    "title": "Our Trusted Partners",
+    "description": "We're honored to collaborate with industry leaders and innovators. Our partnerships not only reflect our commitment to excellence but also enrich the solutions we provide."
+  },
+   "features": {
+    "title": "Application Features",
+    "security": "Security & Ease of Selection",
+    "ai_based": "AI-Based Suggestions",
+    "real_selection": "Real Home Appliances Selection",
+    "designers_connection": "Connect with Famous Designers",
+    "sentiment_analysis": "Customer Sentiment Analysis",
+    "cost_effective": "Time and Cost-Effective"
+  },
+   "audience": {
+    "sectionTitle": "Who Are Our Main Audience?",
+    "interiorDesignClient": {
+      "title": "Interior Design Client",
+      "description": "Individuals looking for professional and integrated design for their home or office interior space."
+    },
+    "homeDecorCustomers": {
+      "title": "Home Decoration Customers",
+      "description": "Users who intend to change or improve their home decor and are looking for new ideas and products."
+    },
+    "designFirms": {
+      "title": "Design Firms",
+      "description": "Architecture and interior design firms that use our platform to manage projects and communicate with clients."
+    },
+    "furnitureStores": {
+      "title": "Furniture & Home Goods Stores",
+      "description": "Stores that showcase their products for selection and viewing in virtually designed spaces."
+    },
+    "freelanceDesigners": {
+      "title": "Freelance Designers",
+      "description": "Independent designers who use our tools to showcase their portfolio, attract projects, and collaborate with others."
+    }
+  },
+  "footer2": {
+    "whyUsTitle": "Why Choose Us?",
+    "confidential": "Your Data Remains Confidential",
+    "latestTech": "Using the Latest Technology",
+    "assurance": "Customer Assurance",
+    "nextText": "Next Text",
+    "quickLinks": "Quick Links",
+    "contactUs": "Contact Us",
+    "aboutUs": "About Us",
+    "projects": "Projects",
+    "services": "Services",
+    "service1": "Interior Design",
+    "service2": "Decoration Consulting",
+    "service3": "Renovation",
+    "address": "Your Company Address",
+    "phoneNumber": "+98-21-12345678",
+    "email": "info@yourdomain.com"
+  },
+  "browse": {
+    "sofa": {
+      "title": "Browse & Search Sofas",
+      "style": "Style",
+      "allStyles": "All Styles",
+      "size": "Size",
+      "allSizes": "All Sizes",
+      "color": "Color",
+      "allColors": "All Colors",
+      "material": "Material",
+      "allMaterials": "All Materials",
+      "minPrice": "Min Price",
+      "maxPrice": "Max Price",
+      "pricePlaceholder": "e.g., 500",
+      "search": "Search",
+      "reset": "Reset",
+      "resultsCount": "{{count}} results found",
+      "sofaTitle": "{{style}} Sofa - {{size}}",
+      "price": "Price",
+      "capacity": "Capacity",
+      "people": "people",
+      "viewProduct": "View Product",
+      "noResults": "No results found matching your criteria."
+    }
+  },
+  "currency": {
+      "toman": "Toman"
+  }
+ 
+}

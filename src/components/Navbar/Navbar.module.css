@@ -1,0 +1,66 @@
+.navbar {
+  display: flex;
+  /* justify-content: space-around; */
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #111;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100vw;
+  gap: 5px;
+  
+}
+
+.logo a {
+  
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--text);
+  text-decoration: none;
+  margin-left: 10px;
+}
+
+.navList {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 2rem;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+.navLink {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+  padding-bottom: 5px;
+  position: relative;
+}
+
+.navLink:hover {
+  color: var(--text);
+}
+
+.navLink.active {
+  color: var(--text);
+}
+
+.navLink.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--accent);
+}
+
+.menuButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+}

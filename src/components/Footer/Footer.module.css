@@ -1,0 +1,173 @@
+/* فایل: src/components/Footer/Footer.module.css (نسخه نهایی با پشتیبانی کامل از RTL) */
+
+.container {
+  width: 100%;
+  background-color: #050000;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.columns {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.column {
+  width: 23%;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  /* === تغییر کلیدی ۱: تنظیم تراز پیش‌فرض (LTR) === */
+  text-align: left; 
+}
+
+.column > a,
+.column > p {
+  margin: 0;
+}
+
+/* ستون اول */
+.companyTitle {
+  color: #FFD700;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #E6E6E6;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.socialIcons {
+  display: flex;
+  flex-direction: row;
+  margin-top: 12px;
+  gap: 15px;
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  background-color: #FFD700;
+  border-radius: 50%;
+  transition: transform 0.2s ease-in-out;
+  padding: 7px;
+  box-sizing: border-box;
+}
+
+.iconWrapper:hover {
+  transform: scale(1.1);
+}
+
+.iconImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ستون‌های دیگر */
+.sectionTitle {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+}
+
+.link, .infoText {
+  color: #D9E2EC;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s ease-in-out;
+}
+
+.link:hover {
+  color: #FFD700;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contactText {
+  color: #D9E2EC;
+  font-size: 0.9rem;
+}
+
+.badgesRow {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.badgeWrap {
+  display: block;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: opacity 0.2s;
+}
+.badgeWrap:hover {
+  opacity: 0.9;
+}
+
+.storeBadge {
+  width: 160px;
+  height: 48px;
+  object-fit: contain;
+}
+
+
+/* 
+=================================================
+  === تغییر کلیدی ۲: استایل‌های مخصوص راست‌چین (RTL) ===
+=================================================
+*/
+[dir="rtl"] .column {
+  text-align: right;
+}
+
+/* 
+  برای آیتم‌هایی که flex هستند، جهت آن‌ها را معکوس می‌کنیم
+  تا در حالت RTL، آیکون سمت راست متن قرار بگیرد.
+*/
+[dir="rtl"] .socialIcons,
+[dir="rtl"] .contactItem,
+[dir="rtl"] .badgesRow {
+  flex-direction: row-reverse;
+}
+
+
+/* --- Media Queries --- */
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 24px 20px 28px 20px;
+  }
+  .column {
+    width: 47%;
+  }
+}
+
+@media (max-width: 767px) {
+  .columns {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .column {
+    width: 100%;
+  }
+}

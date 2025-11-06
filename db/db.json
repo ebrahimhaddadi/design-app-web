@@ -1,0 +1,224 @@
+{
+  "sofas": [
+    {
+      "id": 1576,
+      "link": "https://nirvanasun.com/product/sofa-1576",
+      "count": 7,
+      "style": "مدرن",
+      "size": "بزرگ",
+      "price": 195000,
+      "color": "سفید",
+      "material": "پارچه"
+    },
+    {
+      "id": 1577,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 5,
+      "style": "مدرن",
+      "size": "کوچک",
+      "price": 150000,
+      "color": "طوسی روشن",
+      "material": "چرم"
+    },
+    {
+      "id": 1578,
+      "link": "https://moblbaros.com/shop/%D9%85%D8%A8%D9%84-%DA%A9%D9%84%D8%A7%D8%B3%DB%8C%DA%A9-%D8%B3%D8%A7%D8%AF%D9%87-%D9%88-%D8%B8%D8%B1%DB%8C%D9%81-%DB%B7-%D9%86%D9%81%D8%B1%D9%87-%D9%81%D8%B1%D8%A7%D9%86%D8%B3%D9%88%DB%8C-%D8%B1%D8%A7/",
+      "count": 9,
+      "style": "کلاسیک",
+      "size": "بزرگ",
+      "price": 120000,
+      "color": "کرم",
+      "material": "کتان"
+    },
+    {
+      "id": 1579,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 3,
+      "style": "کلاسیک",
+      "size": "کوچک",
+      "price": 80000,
+      "color": "قهوه ای",
+      "material": "پارچه"
+    },
+    {
+      "id": 1580,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 5,
+      "style": "کلاسیک",
+      "size": "بزرگ",
+      "price": 100000,
+      "color": "سبز",
+      "material": "پارچه"
+    },
+    {
+      "id": 1581,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 5,
+      "style": "کلاسیک",
+      "size": "بزرگ",
+      "price": 90000,
+      "color": "طوسی",
+      "material": "کتان"
+    },
+    {
+      "id": 1582,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 7,
+      "style": "مدرن",
+      "size": "بزرگ",
+      "price": 135000,
+      "color": "طوسی",
+      "material": "پارچه"
+    },
+    {
+      "id": 1583,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 9,
+      "style": "مدرن",
+      "size": "کوچک",
+      "price": 220000,
+      "color": "کرم",
+      "material": "پارچه"
+    },
+    {
+      "id": 1584,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 1,
+      "style": "کلاسیک",
+      "size": "کوچک",
+      "price": 55000,
+      "color": "قرمز",
+      "material": "چرم"
+    },
+    {
+      "id": 1585,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 5,
+      "style": "مدرن",
+      "size": "بزرگ",
+      "price": 135000,
+      "color": "شکلاتی",
+      "material": "کتان"
+    },
+    {
+      "id": 1586,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 7,
+      "style": "کلاسیک",
+      "size": "بزرگ",
+      "price": 150000,
+      "color": "کرم",
+      "material": "پارچه"
+    },
+    {
+      "id": 1587,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 7,
+      "style": "مدرن",
+      "size": "کوچک",
+      "price": 150000,
+      "color": "طوسی",
+      "material": "کتان"
+    },
+    {
+      "id": 1588,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 5,
+      "style": "مدرن",
+      "size": "بزرگ",
+      "price": 120000,
+      "color": "کرم",
+      "material": "پارچه"
+    },
+    {
+      "id": 1589,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 7,
+      "style": "کلاسیک",
+      "size": "بزرگ",
+      "price": 230000,
+      "color": "کرم",
+      "material": "چرم"
+    },
+    {
+      "id": 1560,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 9,
+      "style": "مدرن",
+      "size": "کوچک",
+      "price": 195000,
+      "color": "شکلاتی",
+      "material": "پارچه"
+    },
+    {
+      "id": 1561,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 7,
+      "style": "مدرن",
+      "size": "بزرگ",
+      "price": 190000,
+      "color": "کرم",
+      "material": "کتان"
+    },
+    {
+      "id": 1562,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 9,
+      "style": "مدرن",
+      "size": "بزرگ",
+      "price": 250000,
+      "color": "طوسی",
+      "material": "کتان"
+    },
+    {
+      "id": 1563,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 3,
+      "style": "کلاسیک",
+      "size": "بزرگ",
+      "price": 60000,
+      "color": "کرم",
+      "material": "پارچه"
+    },
+    {
+      "id": 1564,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 5,
+      "style": "مدرن",
+      "size": "کوچک",
+      "price": 85000,
+      "color": "کرم",
+      "material": "چرم"
+    },
+    {
+      "id": 1565,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 5,
+      "style": "مدرن",
+      "size": "کوچک",
+      "price": 110000,
+      "color": "طوسی",
+      "material": "پارچه"
+    },
+    {
+      "id": 1566,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 9,
+      "style": "کلاسیک",
+      "size": "بزرگ",
+      "price": 180000,
+      "color": "کرم",
+      "material": "پارچه"
+    },
+    {
+      "id": 1567,
+      "link": "https://nirvanasun.com/product/fita-l-sofa",
+      "count": 7,
+      "style": "مدرن",
+      "size": "کوچک",
+      "price": 170000,
+      "color": "شکلاتی",
+      "material": "کتان"
+    }
+  ]
+}

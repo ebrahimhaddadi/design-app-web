@@ -1,0 +1,100 @@
+/* متغیرهای رنگی برای نگهداری و استفاده آسان */
+:root {
+  --neon-pink: #FF2FB9;
+  --neon-purple: #A855F7;
+  --neon-cyan: #22D3EE;
+  --neon-lime: #84F000;
+  --neon-yellow: #FFC04D;
+  --card-bg: #0B0B0F; /* پس‌زمینه تیره کارت */
+  --card-radius: 16px;
+  --border-width: 2px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+  padding: 40px 20px;
+  background-color: #232323; /* رنگ پس‌زمینه بخش، مشابه home.tsx */
+  flex-wrap: wrap; /* برای واکنش‌گرایی */
+}
+
+/* 
+  این عنصر والد، بوردر گرادیانت را ایجاد می‌کند.
+  کارت اصلی (cardContent) داخل آن قرار می‌گیرد.
+*/
+.cardWrapper {
+  flex: 1; /* اجازه می‌دهد کارت‌ها فضای موجود را پر کنند */
+  min-width: 280px; /* حداقل عرض برای هر کارت */
+  max-width: 350px; /* حداکثر عرض */
+  position: relative;
+  border-radius: calc(var(--card-radius) + var(--border-width));
+  padding: var(--border-width); /* این همان ضخامت بوردر است */
+  background: linear-gradient(
+    45deg, 
+    var(--neon-pink), 
+    var(--neon-purple), 
+    var(--neon-cyan), 
+    var(--neon-lime), 
+    var(--neon-yellow)
+  );
+  box-shadow: 0 8px 32px -4px rgba(168, 85, 247, 0.2); /* سایه بنفش ملایم */
+}
+
+/* محتوای داخلی کارت */
+.cardContent {
+  background-color: var(--card-bg);
+  border-radius: var(--card-radius);
+  padding: 24px;
+  height: 100%;
+  color: #E5ECF8; /* رنگ متن پیش‌فرض */
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+/* برای پشتیبانی از RTL */
+[dir="rtl"] .header {
+  flex-direction: row-reverse;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.icon {
+  font-size: 1.5rem;
+  opacity: 0.9;
+}
+
+.value {
+  font-size: 2.25rem;
+  font-weight: 800;
+  margin: 8px 0;
+}
+
+.caption {
+  color: #9aa1a9;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* واکنش‌گرایی */
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .cardWrapper {
+    width: 100%;
+    max-width: 500px; /* در حالت ستونی، عرض کارت‌ها می‌تواند بیشتر باشد */
+  }
+}

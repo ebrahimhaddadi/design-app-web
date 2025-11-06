@@ -1,0 +1,60 @@
+/* ActionButtons.module.css */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; /* در صفحات کوچک دکمه‌ها زیر هم می‌روند */
+  gap: 1.5rem; /* فاصله بین دکمه‌ها */
+  padding: 1rem 0;
+}
+
+.buttonWrapper {
+  position: relative; /* ضروری برای موقعیت‌دهی ::after */
+}
+
+/* این بخش جادوی اصلی است: ساخت نور زیرین */
+.buttonWrapper::after {
+  content: '';
+  position: absolute;
+  bottom: -5px; /* کمی پایین‌تر از دکمه */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 60%;
+  background-color: #E3b76a; /* همان رنگ طلایی زیبای تم شما */
+  filter: blur(17px); /* ایجاد افکت محو و نورانی */
+  z-index: -1; /* قرار گرفتن پشت دکمه */
+  opacity: 0.7;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.actionButton {
+  display: inline-block;
+  background-color: #f0efef;
+  color: #1a1a1a;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0.8rem 1.8rem;
+  border-radius: 14px;
+  text-decoration: none; /* حذف زیرخط لینک */
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+}
+
+/* افکت‌های هاور برای جذابیت بیشتر */
+.actionButton:hover {
+  transform: translateY(-3px); /* دکمه کمی بالا می‌رود */
+  box-shadow: 0 7px 15px rgba(0, 0, 0, 0.15);
+}
+
+.buttonWrapper:hover::after {
+  opacity: 1; /* نور زیرین قوی‌تر می‌شود */
+  transform: translateX(-50%) scale(1.05);
+}
+
+/* استایل برای حالت فشرده شدن دکمه */
+.actionButton:active {
+  transform: translateY(-1px);
+}

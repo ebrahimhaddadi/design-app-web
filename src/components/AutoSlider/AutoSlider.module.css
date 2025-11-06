@@ -1,0 +1,121 @@
+/* --- متغیرهای اصلی از کامپوننت خوانده می‌شوند --- */
+.container {
+  width: 100%;
+  height: calc(var(--item-height) + 24px);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.scroller {
+  width: 100%;
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 0 var(--side-space);
+  /* مخفی کردن اسکرول بار در مرورگرهای مختلف */
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+.scroller::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/* --- هر اسلاید --- */
+.slide {
+  flex: 0 0 var(--item-width);
+  width: var(--item-width);
+  height: var(--item-height);
+  scroll-snap-align: center;
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background-color: #111;
+  transform-origin: center center;
+  
+  /* اتصال انیمیشن‌ها به تایم‌لاین اسکرول */
+  animation: slide-anim linear both;
+  animation-timeline: view(inline);
+  animation-range: entry -25% cover 125%;
+}
+
+/* --- انیمیشن اصلی اسلایدها (scale, opacity, rotateY, translateY) --- */
+@keyframes slide-anim {
+  from {
+    transform: perspective(1000px) scale(0.86) translateY(16px) rotateY(8deg);
+    opacity: 0.65;
+  }
+  
+  /* وضعیت میانی (مرکزی) */
+  50% {
+    transform: perspective(1000px) scale(1) translateY(0) rotateY(0deg);
+    opacity: 1;
+    z-index: 3;
+  }
+
+  to {
+    transform: perspective(1000px) scale(0.86) translateY(16px) rotateY(-8deg);
+    opacity: 0.65;
+  }
+}
+
+/* --- تصویر داخل اسلاید --- */
+.imageContainer {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center center;
+  width: calc(100% + (2 * var(--parallax-offset))); /* 118% width */
+  left: calc(-1 * var(--parallax-offset)); /* -9% */
+  height: 100%;
+
+  /* انیمیشن پارالاکس تصویر */
+  animation: parallax-anim linear both;
+  animation-timeline: view(inline);
+  animation-range: entry -25% cover 125%;
+}
+
+@keyframes parallax-anim {
+  from {
+    transform: translateX(calc(-1 * var(--parallax-offset)));
+  }
+  50% {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(var(--parallax-offset));
+  }
+}
+
+/* --- ماسک‌های کناری --- */
+.edgeMaskLeft, .edgeMaskRight {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: var(--side-space);
+  background: linear-gradient(to right, rgba(0,0,0,0.1), rgba(0,0,0,0));
+  pointer-events: none;
+  z-index: 5;
+}
+
+.edgeMaskLeft {
+  left: 0;
+}
+
+.edgeMaskRight {
+  right: 0;
+  transform: scaleX(-1); /* آینه کردن گرادیانت */
+}
+
+/* برای مرورگرهایی که هنوز از animation-range پشتیبانی کامل نمی‌کنند، یک حالت ساده‌تر ارائه می‌دهیم */
+@supports not (animation-timeline: view()) {
+  .slide {
+    animation: none;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+  }
+  .imageContainer {
+    animation: none;
+  }
+  /* در این حالت انیمیشن هنگام اسکرول دستی وجود ندارد، اما پخش خودکار کار می‌کند */
+}

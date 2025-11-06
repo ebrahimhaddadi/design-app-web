@@ -1,0 +1,134 @@
+/* SearchBox.module.css */
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* 12px */
+  background-color: #232323; /* پس‌زمینه کانتینر */
+  padding: 0.5rem; /* 8px */
+  border-radius: 16px; /* گردی کامل */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 900px; /* یک عرض حداکثر برای ظاهر بهتر */
+  margin: 2rem auto; /* وسط‌چین کردن */
+}
+
+/* --- بخش اینپوت --- */
+.inputWrapper {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  padding: 0 0.75rem;
+  min-width: 200px;
+}
+
+.searchIcon {
+  margin-right: 0.5rem;
+  flex-shrink: 0;
+}
+
+.inputField {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e5e7eb;
+  font-size: 1rem;
+  padding: 0.75rem 0.5rem; /* 12px 8px */
+}
+
+.inputField::placeholder {
+  color: #9ca3af;
+  opacity: 0.7;
+}
+
+.clearButton {
+  background: #374151;
+  border: none;
+  color: #e5e7eb;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.clearButton:hover {
+  background-color: #4b5563;
+}
+
+/* --- بخش فیلترها (Chips) --- */
+.filtersWrapper {
+  display: flex;
+  gap: 0.5rem; /* 8px */
+}
+
+.filterChip {
+  background-color: #374151; /* رنگ چیپ غیرفعال */
+  color: #e5e7eb;
+  border: 1px solid transparent;
+  padding: 0.6rem 1rem; /* 10px 16px */
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  white-space: nowrap; /* جلوگیری از شکستن متن */
+}
+
+.filterChip:hover {
+  background-color: #4b5563;
+}
+
+.filterChip.active {
+  background-color: #7b5cff; /* رنگ بنفش برای چیپ فعال */
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 0 10px rgba(123, 92, 255, 0.5);
+}
+
+/* --- دکمه جستجو --- */
+.searchButton {
+  background-color: #FFB703; /* رنگ زرد اصلی */
+  color: #111827; /* متن تیره برای کنتراست */
+  border: none;
+  padding: 0.75rem 1.5rem; /* 12px 24px */
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  flex-shrink: 0; /* جلوگیری از کوچک شدن */
+}
+
+.searchButton:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 20px rgba(255, 183, 3, 0.4);
+}
+
+/* --- حالت رسپانسیو برای موبایل --- */
+@media (max-width: 991px) {
+  .container {
+    flex-direction: column;
+    padding: 1rem;
+  }
+  
+  .mobileTopRow {
+    display: flex;
+    width: 100%;
+    gap: 0.75rem;
+  }
+
+  .filtersWrapper {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap; /* اجازه به چیپ‌ها برای رفتن به خط بعد */
+  }
+}
